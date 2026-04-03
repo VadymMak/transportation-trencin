@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "routes": "Routes",
+    "whyUs": "Why us",
+    "bus": "Bus",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Reliable transport SK ↔ UA",
+    "title": "Minibus Slovakia",
+    "titleAccent": "↔ Ukraine",
+    "subtitle": "Comfortable and safe transport from Bratislava, Košice and Trenčín to Ukraine. Mercedes Sprinter, 16 seats, experienced driver.",
+    "callCta": "Call now",
+    "whatsappCta": "WhatsApp",
+    "viberCta": "Viber",
+    "nextDepartures": "Upcoming departures",
+    "seatsLeft": "seats available",
+    "bookNow": "Book"
+  },
+  "stats": {
+    "years": "years of experience",
+    "passengers": "happy passengers",
+    "routes": "regular routes",
+    "seats": "seats on bus"
+  },
+  "routes": {
+    "title": "Our routes",
+    "subtitle": "Regular connections between Slovakia and Ukraine",
+    "duration": "Duration",
+    "from": "From",
+    "departure": "Departure",
+    "book": "Book a seat",
+    "friday": "Friday",
+    "sunday": "Sunday"
+  },
+  "whyUs": {
+    "title": "Why travel with us",
+    "subtitle": "6 reasons why over 1000 passengers choose us each year",
+    "comfort": {
+      "title": "Comfort",
+      "desc": "Mercedes Sprinter with AC, USB chargers and WiFi"
+    },
+    "safety": {
+      "title": "Safety",
+      "desc": "Experienced drivers fully licensed and insured"
+    },
+    "punctuality": {
+      "title": "Punctuality",
+      "desc": "We depart and arrive on schedule"
+    },
+    "price": {
+      "title": "Fair price",
+      "desc": "Transparent pricing with no hidden fees"
+    },
+    "luggage": {
+      "title": "Free luggage",
+      "desc": "1 suitcase + carry-on at no extra charge"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "desc": "Always available by phone, WhatsApp and Viber"
+    }
+  },
+  "bus": {
+    "title": "Our bus",
+    "subtitle": "Travel in comfort of a modern Mercedes Sprinter",
+    "model": "Mercedes Sprinter 2022",
+    "seats": "16 seats",
+    "features": {
+      "ac": "Air conditioning",
+      "wifi": "WiFi internet",
+      "usb": "USB chargers",
+      "legroom": "Legroom",
+      "luggage": "Luggage space",
+      "music": "Music system"
+    }
+  },
+  "reviews": {
+    "title": "What our passengers say",
+    "subtitle": "Real reviews from satisfied customers"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Answers to the most common questions about transport",
+    "q1": "How can I book a seat?",
+    "a1": "Call us, write on WhatsApp or Viber. Booking is confirmed after a deposit.",
+    "q2": "How much luggage can I bring?",
+    "a2": "1 large suitcase + 1 carry-on for free. Extra luggage for a fee.",
+    "q3": "Where is the boarding point in Bratislava?",
+    "a3": "The boarding point is near the main railway station. Exact location provided at booking.",
+    "q4": "How long does the trip from Bratislava to Uzhhorod take?",
+    "a4": "The trip takes approximately 6 hours including a border stop.",
+    "q5": "What documents do I need?",
+    "a5": "A valid passport or ID card (for EU citizens).",
+    "q6": "What if I'm late for departure?",
+    "a6": "Please inform us in advance. We wait a maximum of 10 minutes after scheduled departure."
+  },
+  "cta": {
+    "title": "Book your seat today",
+    "subtitle": "Contact us by phone or messenger",
+    "skPhone": "SK Phone",
+    "uaPhone": "UA Phone"
+  },
+  "footer": {
+    "tagline": "Reliable transport Slovakia ↔ Ukraine since 2019",
+    "routes": "Routes",
+    "contacts": "Contacts",
+    "rights": "All rights reserved"
+  }
+}

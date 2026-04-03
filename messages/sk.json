@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "routes": "Trasy",
+    "whyUs": "Prečo my",
+    "bus": "Autobus",
+    "reviews": "Recenzie",
+    "faq": "Otázky",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "badge": "Spoľahlivá preprava SK ↔ UA",
+    "title": "Minibus Slovensko",
+    "titleAccent": "↔ Ukrajina",
+    "subtitle": "Pohodlná a bezpečná preprava z Bratislavy, Košíc a Trenčína na Ukrajinskú cestu. Mercedes Sprinter, 16 miest, skúsený vodič.",
+    "callCta": "Zavolať teraz",
+    "whatsappCta": "WhatsApp",
+    "viberCta": "Viber",
+    "nextDepartures": "Najbližšie odchody",
+    "seatsLeft": "miest voľných",
+    "bookNow": "Rezervovať"
+  },
+  "stats": {
+    "years": "rokov skúseností",
+    "passengers": "spokojných cestujúcich",
+    "routes": "pravidelné trasy",
+    "seats": "miest v autobuse"
+  },
+  "routes": {
+    "title": "Naše trasy",
+    "subtitle": "Pravidelné spojenia medzi Slovenskom a Ukrajinou",
+    "duration": "Trvanie",
+    "from": "Od",
+    "departure": "Odchod",
+    "book": "Rezervovať miesto",
+    "friday": "Piatok",
+    "sunday": "Nedeľa"
+  },
+  "whyUs": {
+    "title": "Prečo cestovať s nami",
+    "subtitle": "6 dôvodov, prečo si nás vyberá viac ako 1000 cestujúcich ročne",
+    "comfort": {
+      "title": "Pohodlie",
+      "desc": "Mercedes Sprinter s klimatizáciou, USB nabíjačkami a WiFi"
+    },
+    "safety": {
+      "title": "Bezpečnosť",
+      "desc": "Skúsení vodiči s plnou licenciou a poistením"
+    },
+    "punctuality": {
+      "title": "Presnosť",
+      "desc": "Odchádzame a prichádzame podľa harmonogramu"
+    },
+    "price": {
+      "title": "Férová cena",
+      "desc": "Transparentné ceny bez skrytých poplatkov"
+    },
+    "luggage": {
+      "title": "Batožina zdarma",
+      "desc": "1 kufor + príručná batožina bez príplatku"
+    },
+    "support": {
+      "title": "Podpora 24/7",
+      "desc": "Vždy dostupní na telefóne, WhatsApp a Viber"
+    }
+  },
+  "bus": {
+    "title": "Náš autobus",
+    "subtitle": "Cestujte v komforte moderného Mercedes Sprinter",
+    "model": "Mercedes Sprinter 2022",
+    "seats": "16 miest",
+    "features": {
+      "ac": "Klimatizácia",
+      "wifi": "WiFi internet",
+      "usb": "USB nabíjačky",
+      "legroom": "Priestor na nohy",
+      "luggage": "Batožinový priestor",
+      "music": "Hudobný systém"
+    }
+  },
+  "reviews": {
+    "title": "Čo hovoria naši cestujúci",
+    "subtitle": "Skutočné recenzie od spokojných zákazníkov"
+  },
+  "faq": {
+    "title": "Časté otázky",
+    "subtitle": "Odpovede na najčastejšie otázky o preprave",
+    "q1": "Ako môžem rezervovať miesto?",
+    "a1": "Zavolajte nám, napíšte na WhatsApp alebo Viber. Rezervácia je potvrdená po zálohe.",
+    "q2": "Koľko batožiny môžem vziať?",
+    "a2": "1 veľký kufor + 1 príručná batožina zdarma. Ďalšia batožina za príplatok.",
+    "q3": "Kde je nástupné miesto v Bratislave?",
+    "a3": "Nástupné miesto je pri hlavnej stanici. Presné miesto dostanete pri rezervácii.",
+    "q4": "Ako dlho trvá cesta z Bratislavy do Užhorodu?",
+    "a4": "Cesta trvá približne 6 hodín vrátane zastávky na hranici.",
+    "q5": "Aké doklady potrebujem?",
+    "a5": "Platný cestovný pas alebo občiansky preukaz (pre občanov EÚ).",
+    "q6": "Čo ak meškám na odchod?",
+    "a6": "Informujte nás vopred. Čakáme maximálne 10 minút po plánovanom čase odchodu."
+  },
+  "cta": {
+    "title": "Rezervujte si miesto ešte dnes",
+    "subtitle": "Kontaktujte nás cez telefón alebo messenger",
+    "skPhone": "Telefón SK",
+    "uaPhone": "Telefón UA"
+  },
+  "footer": {
+    "tagline": "Spoľahlivá preprava Slovensko ↔ Ukrajina od roku 2019",
+    "routes": "Trasy",
+    "contacts": "Kontakty",
+    "rights": "Všetky práva vyhradené"
+  }
+}
